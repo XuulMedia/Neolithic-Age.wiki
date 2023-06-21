@@ -1,0 +1,31 @@
+## Major Changes
+
+This is where I will document major changes to familiar vanilla mechanics
+
+### Gravity
+
+I added gravity to a lot more blocks. So it makes it much harder to build a roof or dig under dirt. Be careful when digging and building, and don't count on making a bridge across that deadly chasm.
+
+### Monsters and light
+Torches now burn out after a set number of ticks, and must be lit up again with a Firestarter. This means caves will go dark again after some time allowing monsters to spawn yet again. 
+
+However having to constantly babysit you bases lights is annoying so there are ways to prevent monster spawns even early on. Cut stone (bricks made into block form) prevents anything from spawning on it, and using thatch for a roof prevents them from spawning on top of it. While this still requires maintenance you can eventually craft torches that last much longer - at a higher cost, of use some Redstone lighting to keep things illuminated forever. 
+
+### Trees
+
+Logs require a tool to break properly and the drops from trees have changed. Logs do not drop blocks, but an item version that cannot be placed in the world. You will need to cut any logs into a useable form with a saw. 
+Saplings have had their drop rate greatly reduced making it harder to farm trees (at least early on).
+Leaves also drop sticks, so it is much easier to get some quickly for tools, since crafting a few sticks from log requires a lot of steps and is wasteful.
+
+### Tools
+Wooden tools are no more, instead we craft flint tools that will last much longer as metal is hard to acquire early.
+New types of tools have been added to the game as well
+Knife(used in plant cut and as a weapon)
+Hammer(used to crush stone and ores)
+Spear(an early game trident)
+
+### Metals & HEAT
+One mechanic this mod adds is HEAT. Nearly all new workbenches require you to burn fuel to a certain level in order to actually craft things. Coal and charcoal are useful for this but logs are also an important fuel. Each has its own max temperature it can support and as you advance in the game you will need to search for better materials to melt higher level metals.
+
+After you have Flint tools your next task is to find enough copper and tin to create bronze
+
