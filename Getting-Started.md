@@ -12,4 +12,7 @@ Once you have two pieces of flint craft them together to knap them into a primit
 
 With a knife in hand find some plants and cut them to get plant fiber, gather more sticks too since you will need them. While harvesting plants keep an eye out for more flint - you will need a lot of it.
 
-Once you have a bunch of flint and plant fibers we ca
+Once you have a bunch of flint and plant fibers we can finally make some tools. Craft the flint in a grid like a crafting table to make a knapping station- thing of it like a spot dedicated to using flint to make other tools. IT works like a stonecutter so you can make all your toolheads here.
+
+You also need to braid 3 fiber together to get something to attach the toolhead. Now you can make an axe, pick, and more.
+
