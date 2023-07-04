@@ -23,7 +23,7 @@ Leaves also drop sticks, so it is much easier to get some quickly for tools, sin
 ### Tools
 Wooden tools are no more, instead we craft flint tools that will last much longer as metal is hard to acquire early.
 Mining level is planned to be as follows
-Flint > Bronze > Iron > Steel > Diamond
+> Flint > Bronze > Iron > Steel > Diamond
 
 New types of tools have been added to the game as well
 Knife(used in plant cut and as a weapon)
@@ -32,10 +32,10 @@ Spear(an early game trident)
 
 ### Mining level
 With the new mining levels some blocks are unavailable without the right tools. Nearly everything requires at least some tool, with flint being the basic.
-Requires Bronze: Iron Ore, all bronze, all copper, lapis, Coal, 
-Requires Iron: Redstone,  Gold Ore, Quartz, Deepslate
-Requires Steel: Diamond, Silver Ore, Emerald Ore, Endstone, Redstone
-Requires Diamond: Netherrite, ancient debris, Obsidian
+> Requires Bronze: Iron Ore, all bronze, all copper, lapis, Coal, 
+> Requires Iron: Redstone,  Gold Ore, Quartz, Deepslate
+> Requires Steel: Diamond, Silver Ore, Emerald Ore, Endstone, Redstone
+> Requires Diamond: Netherrite, ancient debris, Obsidian
 
 
 
