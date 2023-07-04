@@ -31,8 +31,16 @@ After you have Flint tools your next task is to find enough copper and tin to cr
 
 ### Food
 Health will not regenerate when food is full. Nearly every type of food has also been modified in some way. Most foods are weaker and some are now dangerous. Broadly food is broken up into 5 tiers
-> Dangerous: Causes poison, hunger and nausea. Eating these foods well have you worse off than going hungry
-    --> 
+*  Dangerous: Causes poison, hunger and nausea. Eating these foods well have you worse off than going hungry.
+> Rotten flesh, all raw meat, spider eyes and Poisonous Potatoes
+* Poor Quality: These foods provide no debuffs but are significantly worse than vanilla in terms of hunger and saturation
+> Raw vegetables, berries and honey. One change is that berries can be eaten fast and even when at full hunger
+* Average Foods: This level of food provides a decent amount of hunger and saturation, but requires processing
+> Cooked meats and fish, Baked potatoes and Bread
+* Meals: Foods at this level are considered a full meal. They provide a lot of hunger and saturation and some of them even provide buffs
+> Soups and Stews, pumpkin pie, Sandwich, Salad
+* Super foods: Right now golden food is left alone, as well as Chorus fruit and suspicious stew. I might change this later
+   
 
 
 
