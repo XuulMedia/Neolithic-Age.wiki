@@ -31,18 +31,29 @@ Hammer(used to crush stone and ores)
 Spear(an early game trident)
 
 ### Mining level
-With the new mining levels some blocks are unavailable without the right tools. Nearly everything requires at least some tool, with flint being the basic.
+With the new mining levels some blocks are unavailable without the right tools. Nearly everything requires at least some tool, with flint being the basic. The plan is for bronze and Diamond to have more enchantability in addition to being a higher tier.
 > Requires Bronze: Iron Ore, all bronze, all copper, lapis, Coal\
 > Requires Iron: Redstone,  Gold Ore, Quartz, Deepslate\
 > Requires Steel: Diamond, Silver Ore, Emerald Ore, Endstone, Redstone\
 > Requires Diamond: Netherrite, ancient debris, Obsidian\
 
+### Crafting
+Many crafting and smelting recipes have been disabled. Most smelting and cooking recipes require the new "Forge" block or a campfire in order to work.\
+To start off you need to create a Flint Knapping Station, using 4 flint, just like you would a crafting table. From here you can efficiently use flint to create the various tool heads.\
 
+Many metals can be smashed with a hammer into dusts. These dusts can be combined to create alloys for better materials.  Dusts also usually smelt almost twice as fast in a Forge or Foundry, so it may be worth it to use a hammer and smash your ores first. 
 
 ### Metals & HEAT
-One mechanic this mod adds is HEAT. Nearly all new workbenches require you to burn fuel to a certain level in order to actually craft things. Coal and charcoal are useful for this but logs are also an important fuel. Each has its own max temperature it can support and as you advance in the game you will need to search for better materials to melt higher level metals.
+One mechanic this mod adds is **HEAT**. Nearly all new workbenches require you to burn fuel to a certain level in order to actually craft things. Coal and charcoal are useful for this but logs are also an important fuel. Each has its own max temperature it can support and as you advance in the game you will need to search for better materials to melt higher level metals. **HEAT** workstations cook quickly if they are not being fed fuel, so be careful if you are smelting a high heat material, if the block cools down enough it will stop working. Some recipes are more forgiving and exist at levels below the burn level of a material
 
-After you have Flint tools your next task is to find enough copper and tin to create bronze
+At the moment there are **4** levels of heat and **3** burn times.\
+> Heat Levels are LOW (250), MEDIUM(350), HIGH(500) and NETHER(650)\
+> Burn times are SHORT (15 seconds), AVERAGE (80 seconds), and LONG (120 seconds)
+
+
+After you have Flint tools your next task is to find some clay. You can mix the clay with any stone dust to create bricks. With enough bricks you can make the Forge and start to work on metals.
+
+The first metals you can collect are copper and tin. These metals are not useable as tools on their own and need to be blended together. In order to do that they must be smashed into dust then combined. Once you have bronze dust you can use the forge to create ingots.
 
 ### Food
 Health will not regenerate when food is full. Nearly every type of food has also been modified in some way. Most foods are weaker and some are now dangerous. Broadly food is broken up into 5 tiers
