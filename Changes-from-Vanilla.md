@@ -29,3 +29,13 @@ One mechanic this mod adds is HEAT. Nearly all new workbenches require you to bu
 
 After you have Flint tools your next task is to find enough copper and tin to create bronze
 
+### Food
+Health will not regenerate when food is full. Nearly every type of food has also been modified in some way. Most foods are weaker and some are now dangerous. Broadly food is broken up into 5 tiers
+> Dangerous: Causes poison, hunger and nausea. Eating these foods well have you worse off than going hungry
+    --> 
+
+
+
+
+
+
