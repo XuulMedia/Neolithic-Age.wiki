@@ -7,7 +7,11 @@ This is where I will document major changes to familiar vanilla mechanics
 I added gravity to a lot more blocks. So it makes it much harder to build a roof or dig under dirt. Be careful when digging and building, and don't count on making a bridge across that deadly chasm.
 
 ### World Gen
-Flint nodules spawn on the surface of the overworld. They drop one flint and are needed for early game progression. Two new ores have been added. Tin Ore, that spawns evenly between y 16 - 90 in the overworld and Nether Silver Ore that that spawns evenly between y -64- 120 in the nether.
+Flint nodules spawn on the surface of the overworld. They drop one flint and are needed for early game progression. New ores have been added.\ 
+**Tin Ore**: spawns between Y2 and Y100 in the overworld in a triangle pattern. There are 2 deposit sizes. It is a bit more rare than copper.\
+**Silver Ore**: spawns in the nether uniformly at any level above Y-64.\
+**"Clay Infused Stone**: spawns in the overworld uniformly from Y30 to Y112 in small nodes. Also spawns in large nodes above in a triangle pattern from Y85 to the world height.
+
 
 ### Monsters and light
 Torches now burn out after a set number of ticks, and must be lit up again with a Firestarter. This means caves will go dark again after some time allowing monsters to spawn yet again. 
