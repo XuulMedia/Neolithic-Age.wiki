@@ -32,10 +32,10 @@ Spear(an early game trident)
 
 ### Mining level
 With the new mining levels some blocks are unavailable without the right tools. Nearly everything requires at least some tool, with flint being the basic.
-> Requires Bronze: Iron Ore, all bronze, all copper, lapis, Coal, 
-> Requires Iron: Redstone,  Gold Ore, Quartz, Deepslate
-> Requires Steel: Diamond, Silver Ore, Emerald Ore, Endstone, Redstone
-> Requires Diamond: Netherrite, ancient debris, Obsidian
+> Requires Bronze: Iron Ore, all bronze, all copper, lapis, Coal\
+> Requires Iron: Redstone,  Gold Ore, Quartz, Deepslate\
+> Requires Steel: Diamond, Silver Ore, Emerald Ore, Endstone, Redstone\
+> Requires Diamond: Netherrite, ancient debris, Obsidian\
 
 
 
