@@ -13,6 +13,9 @@ Logs can be cut with a saw to create a plank item. This can be cut again to make
 #### Saplings
 Saplings have also seen some changes. The drop rate for saplings is very low, and they are much more resistant to fertilizer like bonemeal. Trees also grow a lot slower naturally. This means you will need to travel further out into the world to collect you wood, as a tree farm cannot be set up until much later. Eventually you will be able to obtain a special tool: the scythe. This tool has a 90% chance of returning a sapling allowing you make a more sustainable forest near your base.
 
+## Thatch
+If grass is broken with a knife, it has a high chance of returning thatch. Thatch is used to create thatch blocks, a material that is easy to break and can float in the air. 
+
 ## Stone
 All stones will now break into rock "chunks" when broken unless a tool has silk touch. Stone is broken up into a few categories, requiring different mining levels to collect them. Better stone, takes longer to mine and has more blast protections. Getting Diamond tools allows you to make quick work of any stone.
 
@@ -50,6 +53,17 @@ When stone is crushed with a hammer, either by mining with the hammer or combini
 Clay is a very important resource to early game crafters. Unlike in vanilla clay is a required resource for progression. Clay can be found in the usual places, as well as in the new Clay Infused Shale Blocks that generates above Y level 45. 
 Natural clay needs to be combined with a dust, to create colored clay. This colored clay can be set at a campfire for a time, or processed in a furnace style block to create bricks. Bricks are needed to create many blocks you are familiar with and a few new ones. In many vanilla recipes that you would need cobblestone, bricks are needed instead.
 Once you have a good number of bricks of the same type, you can combine them in a crafting grid to make brick blocks. These are much stronger than cobblestone, and have the added benefit of being a "cut stone" block, meaning they prevent mobs from spawning on them.
+
+## Ores
+Metals and ore are an important part of the mid game, and new ores have been added to the game. Mining levels have been adjusted with the hope to smooth out the progression into the midgame. With the addition of stone and wood mining levels, the hope is that things will stay relevant a bit longer.
+
+#### Ore Tool Requirements
+* Flint Tools: Copper, Tin
+* Bronze Tools: Iron, Lapis, Quartz
+* Iron: Coal, Gold, Redstone
+* Steel: Diamond, Emerald, Silver
+* Diamond: Ancient Debris
+
 
 
 
