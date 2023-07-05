@@ -2,8 +2,8 @@ One of the main ideas behind this mod is to slow down progression of the game, a
 
 ## Flint (neolithic) Era: 
 Basic tools, hunting, campfires. Mostly limited to existing caves and the surface. Campfire & Flintstation are the primary workstations.\
-## Bronze Era: Better tools. 
- Can start mining and farming. Cannot mine below Y0. The forge is the primary workstation.\
+## Bronze Era:
+Better tools. Can start mining and farming. Cannot mine below Y0. The forge is the primary workstation.\
 ## Iron Era: 
 Can travel to deepslate levels of the world. Can make obsidian for a portal but cannot mine it yet. Early Nether exploration is needed to advance further. The Foundry and anvil/smithy(NYI) are the workstations.\
 ## Steel Era: 
