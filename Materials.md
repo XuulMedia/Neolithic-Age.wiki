@@ -38,16 +38,18 @@ Stone chunks can be combined in a crafting grid to create a cobblestone version 
 When stone is crushed with a hammer, either by mining with the hammer or combining a chunk and hammer in a crafting grid it results in a **dust**. Dusts are used in crafting, and their primary purpose early on is to combine them with clay. Dust + clay creates a **colored clay** that when cooked, results in a brick.
 
 ### Dust Types
-* Stone Dust
+* Stone Dust: Stone, Andesite
 * Deepslate Dust
 * Netherrack Dust
 * Endstone Dust
-* Grey Dust:  Andesite or Tuff 
+
 * Brown Dust: Dripstone or Granite
 * White Dust: calcite or diorite
 * Black Dust: Basalt or Blackstone 
+
 * Sand
 * Red Sand
+* Tuff Ash
 
 ### Clay & Bricks
 Clay is a very important resource to early game crafters. Unlike in vanilla clay is a required resource for progression. Clay can be found in the usual places, as well as in the new Clay Infused Shale Blocks that generates above Y level 45. 
